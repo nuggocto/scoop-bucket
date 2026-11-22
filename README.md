@@ -24,8 +24,10 @@ Installs both `kickoutchi.exe` and `kick.exe` from the release's
 | `orifude` | https://github.com/nuggocto/orifude |
 
 After adding the bucket, install Orifude with `scoop install nuggocto/orifude`.
-Its [website](https://orifude.com) has release notes and the other installation
-methods. Orifude's manifest is maintained through verified release updates and
+Its [README](https://github.com/nuggocto/orifude#start-playing) lists the other
+installation methods, and its
+[changelog](https://github.com/nuggocto/orifude/blob/shrek/CHANGELOG.md) has the
+release notes. Orifude's manifest is maintained through verified release updates and
 does not use Excavator's automatic version rules.
 
 More manifests can be added under `bucket/*.json` as other projects publish
