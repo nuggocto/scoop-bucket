@@ -1,0 +1,13 @@
+{
+  "version": "0.2.0",
+  "description": "Simulate message scheduling and replay queue decisions in the terminal",
+  "homepage": "https://hyakume.org",
+  "license": "Apache-2.0",
+  "architecture": {
+    "64bit": {
+      "url": "https://github.com/nuggocto/hyakume/releases/download/v0.2.0/hyakume-win-x64.zip",
+      "hash": "fd820ae1b9df5651c79d9c486e9cc6b1b932ea707004b797f59ef3d2d752ee09"
+    }
+  },
+  "bin": "hyakume.exe"
+}

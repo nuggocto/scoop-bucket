@@ -20,6 +20,7 @@ Installs both `kickoutchi.exe` and `kick.exe` from the release's
 
 | Manifest | Project |
 | --- | --- |
+| `hyakume` | https://hyakume.org |
 | `kickoutchi` | https://github.com/nuggocto/kickoutchi |
 | `orifude` | https://github.com/nuggocto/orifude |
 
@@ -52,3 +53,8 @@ To test a manifest change before pushing:
 scoop install ./bucket/kickoutchi.json
 scoop uninstall kickoutchi
 ```
+
+## Hyakume
+
+On Windows x86_64, add this bucket and run `scoop install nuggocto/hyakume`.
+Start the terminal demo with `hyakume demo` and press `q` to quit.
